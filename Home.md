@@ -2,6 +2,7 @@ Welcome to the service-alti wiki!
 
 ### Zeitreiehen service
 
+```
   {
     "geometry": "660000.0,190000.0",
     "sr": 21781,
@@ -9,7 +10,7 @@ Welcome to the service-alti wiki!
     "geometryType": "esriGeometryPoint",
     "mapExtent": "656463.402778,187662.847222,663536.597222,192337.152778"
   }
-
+```
 
      $ curl "https://api3.geo.admin.ch/rest/services/ech/MapServer/ch.swisstopo.zeitreihen/releases?geometry=660000.0,190000.0&sr=21781&imageDisplay=2851,1884,256.0&geometryType=esriGeometryPoint&mapExtent=656463.402778,187662.847222,663536.597222,192337.152778"
     
